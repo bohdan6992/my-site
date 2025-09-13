@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Про мене — Мій сайт</title>
+  <meta name="description" content="Чистий код, сильний візуал, доступність і продуктивність. Люблю робити інтерфейси, що приємні у щоденному використанні." />
+  <meta name="theme-color" content="#0b0f1a" />
+  <style>:root{--hero-img:url('https://images.unsplash.com/photo-1531297484001-80022131f5a1?q=80&w=1600&auto=format&fit=crop');}</style>
+  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%236cf3e7'/%3E%3Cstop offset='1' stop-color='%23a98bff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='44' fill='url(%23g)'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"></div>
+  <header>
+    <div class="container nav">
+      <div class="brand"><span class="dot"></span><span>Мій сайт</span></div>
+      <nav>
+        <a href="index.html">Головна</a>
+        <a href="about.html">Про мене</a>
+        <a href="projects.html">Роботи</a>
+        <a href="contact.html">Контакти</a>
+        <label class="toggle" title="Перемкнути тему"><span>Тема</span><span class="switch" id="themeSwitch"></span></label>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero-wrap reveal">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-blob" aria-hidden="true"></div>
+      <div class="hero-content">
+        <span class="kicker"><span class="dot"></span> доставка цінності • швидкість • естетика</span>
+        <h1 class="display">Про мене</h1>
+        <p class="sub-xl">Чистий код, сильний візуал, доступність і продуктивність. Люблю робити інтерфейси, що приємні у щоденному використанні.</p>
+        <div class="cta">
+          <a class="btn primary" href="projects.html">Дивитися кейси</a>
+          <a class="btn ghost" href="about.html">Дізнатися більше</a>
+        </div>
+      </div>
+    </section>
+
+  <section class="reveal" id="about">
+    <h2>Про мене</h2>
+    <p class="lead">Я роблю інтерфейси, які одночасно приємні та швидкі. Люблю чистий код, доступність і уважні деталі.</p>
+    <div class="masonry">
+      <article class="card" style="grid-column:span 6;">
+        <div class="card-inner">
+          <h3>Навички</h3>
+          <p class="meta">HTML/CSS/JS • UI/UX • Оптимізація • Доступність • Безпека</p>
+          <p>Пишу сучасний і семантичний фронтенд, підганяю під Lighthouse 95–100, впроваджую темну/світлу тему.</p>
+        </div>
+      </article>
+      <article class="card" style="grid-column:span 6;">
+        <div class="card-inner">
+          <h3>Інструменти</h3>
+          <p class="meta">Git/GitHub • Netlify/Vercel • Figma • GA/Plausible</p>
+          <p>Налаштовую CI/CD для автодеплою, інтегрую аналітику, формочки та email-нотифікації.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  </main>
+  <footer>
+    <div class="container">© <span id="year"></span> Моє ім'я. З любов'ю до деталей.</div>
+  </footer>
+  <script src="assets/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Контакти — Мій сайт</title>
+  <meta name="description" content="Напишіть мені, якщо потрібен швидкий і красивий сайт / лендинг / дашборд. Відповім оперативно." />
+  <meta name="theme-color" content="#0b0f1a" />
+  <style>:root{--hero-img:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1600&auto=format&fit=crop');}</style>
+  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%236cf3e7'/%3E%3Cstop offset='1' stop-color='%23a98bff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='44' fill='url(%23g)'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"></div>
+  <header>
+    <div class="container nav">
+      <div class="brand"><span class="dot"></span><span>Мій сайт</span></div>
+      <nav>
+        <a href="index.html">Головна</a>
+        <a href="about.html">Про мене</a>
+        <a href="projects.html">Роботи</a>
+        <a href="contact.html">Контакти</a>
+        <label class="toggle" title="Перемкнути тему"><span>Тема</span><span class="switch" id="themeSwitch"></span></label>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero-wrap reveal">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-blob" aria-hidden="true"></div>
+      <div class="hero-content">
+        <span class="kicker"><span class="dot"></span> зв'язок • співпраця • запити</span>
+        <h1 class="display">Контакти</h1>
+        <p class="sub-xl">Напишіть мені, якщо потрібен швидкий і красивий сайт / лендинг / дашборд. Відповім оперативно.</p>
+        <div class="cta">
+          <a class="btn primary" href="projects.html">Дивитися кейси</a>
+          <a class="btn ghost" href="about.html">Дізнатися більше</a>
+        </div>
+      </div>
+    </section>
+
+  <section class="reveal" id="contact">
+    <h2>Зв'язатися</h2>
+    <div class="contact">
+      <form name="contact" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="contact" />
+        <div>
+          <label for="name">Ім'я</label>
+          <input id="name" name="name" type="text" placeholder="Ваше ім'я" required />
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="name@mail.com" required />
+        </div>
+        <div>
+          <label for="msg">Повідомлення</label>
+          <textarea id="msg" name="message" rows="5" placeholder="Коротко опишіть запитання або ідею"></textarea>
+        </div>
+        <button class="btn primary" type="submit">Надіслати</button>
+      </form>
+      <p class="lead" style="text-align:center; margin-top:14px;">Або напишіть у <a href="#">Telegram</a>.</p>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <h2>Відгуки</h2>
+    <div class="carousel" id="carousel">
+      <div class="track">
+        <div class="slide"><p class="quote">“Швидко, красиво, без зайвого.”</p><div class="person">Марія, PM</div></div>
+        <div class="slide"><p class="quote">“Вражає якість анімацій і швидкість завантаження.”</p><div class="person">Олег, Founder</div></div>
+        <div class="slide"><p class="quote">“Адаптив і доступність на рівні.”</p><div class="person">Ірина, дизайнер</div></div>
+      </div>
+      <div class="dots">
+        <button class="dotbtn" data-idx="0" aria-label="Slide 1"></button>
+        <button class="dotbtn" data-idx="1" aria-label="Slide 2"></button>
+        <button class="dotbtn" data-idx="2" aria-label="Slide 3"></button>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer>
+    <div class="container">© <span id="year"></span> Моє ім'я. З любов'ю до деталей.</div>
+  </footer>
+  <script src="assets/script.js"></script>
+</body>
+</html>
